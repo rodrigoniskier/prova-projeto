@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prova de Imunologia - UNIPE</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f7f6;
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+            max-width: 800px;
+            margin: auto;
+        }
+        .header {
+            background-color: #004a8f;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            border-radius: 8px;
+            margin-bottom: 30px;
+        }
+        .header h1, .header h2, .header h3 {
+            margin: 5px 0;
+        }
+        .question-block {
+            background: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .options label {
+            display: block;
+            margin-bottom: 10px;
+            cursor: pointer;
+            padding: 8px;
+            border-radius: 4px;
+        }
+        .options label:hover {
+            background-color: #f0f0f0;
+        }
+        button {
+            display: block;
+            width: 100%;
+            background-color: #28a745;
+            color: white;
+            border: none;
+            padding: 15px;
+            font-size: 18px;
+            border-radius: 8px;
+            cursor: pointer;
+            margin-top: 20px;
+        }
+        button:hover {
+            background-color: #218838;
+        }
+        #resultado {
+            margin-top: 20px;
+            font-size: 1.1em;
+            font-weight: bold;
+            text-align: center;
+            color: #004a8f;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h2>Centro Universitário de João Pessoa (UNIPE)</h2>
+        <h3>Curso de Medicina</h3>
+        <h3>Seleção Para Projeto de Pesquisa</h3>
+        <p>Prof. Rodrigo Niskier</p>
+    </div>
+
+    <form id="quizForm">
+        <div class="question-block">
+            <label><strong>Nome completo do candidato:</strong></label><br>
+            <input type="text" id="studentName" style="width: 100%; padding: 8px; margin-top: 5px;" required>
+        </div>
+
+        <div class="question-block" id="q1">
+            <p><strong>1. Qual das seguintes células atua como um fagócito profissional primário na imunidade inata?</strong></p>
+            <div class="options">
+                <label><input type="radio" name="p1" value="A"> A) Linfócito B</label>
+                <label><input type="radio" name="p1" value="B"> B) Macrófago</label>
+                <label><input type="radio" name="p1" value="C"> C) Linfócito T CD8+</label>
+                <label><input type="radio" name="p1" value="D"> D) Plasmócito</label>
+            </div>
+        </div>
+
+        <div class="question-block" id="q2">
+            <p><strong>2. O sistema complemento é um componente crucial da imunidade inata. Qual é uma das suas principais funções executoras?</strong></p>
+            <div class="options">
+                <label><input type="radio" name="p2" value="A"> A) Produção de anticorpos específicos.</label>
+                <label><input type="radio" name="p2" value="B"> B) Opsonização de patógenos para facilitar a fagocitose.</label>
+                <label><input type="radio" name="p2" value="C"> C) Apresentação de antígenos via MHC classe II.</label>
+                <label><input type="radio" name="p2" value="D"> D) Geração e manutenção de memória imunológica.</label>
+            </div>
+        </div>
+
+        <div class="question-block" id="q3">
+            <p><strong>3. Quais receptores celulares são primariamente responsáveis por reconhecer Padrões Moleculares Associados a Patógenos (PAMPs) na imunidade inata?</strong></p>
+            <div class="options">
+                <label><input type="radio" name="p3" value="A"> A) Receptores do tipo Toll (TLRs).</label>
+                <label><input type="radio" name="p3" value="B"> B) Receptores de Células T (TCRs).</label>
+                <label><input type="radio" name="p3" value="C"> C) Receptores de Células B (BCRs).</label>
+                <label><input type="radio" name="p3" value="D"> D) Moléculas de MHC classe I.</label>
+            </div>
+        </div>
+
+        <div class="question-block" id="q4">
+            <p><strong>4. Durante a resposta inflamatória aguda inata, qual citocina secretada por macrófagos é amplamente conhecida por induzir febre, ativação endotelial e resposta de fase aguda?</strong></p>
+            <div class="options">
+                <label><input type="radio" name="p4" value="A"> A) IL-10</label>
+                <label><input type="radio" name="p4" value="B"> B) TGF-beta</label>
+                <label><input type="radio" name="p4" value="C"> C) TNF-alfa</label>
+                <label><input type="radio" name="p4" value="D"> D) IL-4</label>
+            </div>
+        </div>
+
+        <div class="question-block" id="q5">
+            <p><strong>5. Qual é a principal função dos linfócitos T CD4+ (T auxiliares) no contexto da imunidade adaptativa?</strong></p>
+            <div class="options">
+                <label><input type="radio" name="p5" value="A"> A) Destruir células infectadas por vírus diretamente induzindo apoptose.</label>
+                <label><input type="radio" name="p5" value="B"> B) Secretar citocinas para orquestrar e auxiliar a resposta imune de outras células.</label>
+                <label><input type="radio" name="p5" value="C"> C) Produzir grandes quantidades de imunoglobulinas circulantes.</label>
+                <label><input type="radio" name="p5" value="D"> D) Fagocitar bactérias extracelulares no local da infecção.</label>
+            </div>
+        </div>
+
+        <div class="question-block" id="q6">
+            <p><strong>6. A imensa diversidade dos receptores de antígenos (TCR e BCR) na imunidade adaptativa é gerada principalmente por qual mecanismo biológico?</strong></p>
+            <div class="options">
+                <label><input type="radio" name="p6" value="A"> A) Splicing alternativo de RNA mensageiro.</label>
+                <label><input type="radio" name="p6" value="B"> B) Recombinação somática V(D)J dos segmentos de genes.</label>
+                <label><input type="radio" name="p6" value="C"> C) Edição de RNA mediada por enzimas celulares.</label>
+                <label><input type="radio" name="p6" value="D"> D) Herança genética de múltiplos alelos idênticos maternos e paternos.</label>
+            </div>
+        </div>
+
+        <div class="question-block" id="q7">
+            <p><strong>7. Qual classe de imunoglobulina é tipicamente a primeira a ser produzida e secretada durante uma resposta imune humoral primária, circulando frequentemente na forma de um pentâmero?</strong></p>
+            <div class="options">
+                <label><input type="radio" name="p7" value="A"> A) IgG</label>
+                <label><input type="radio" name="p7" value="B"> B) IgA</label>
+                <label><input type="radio" name="p7" value="C"> C) IgE</label>
+                <label><input type="radio" name="p7" value="D"> D) IgM</label>
+            </div>
+        </div>
+
+        <div class="question-block" id="q8">
+            <p><strong>8. A apresentação de antígenos endógenos (como proteínas virais ou tumorais) para linfócitos T CD8+ citotóxicos ocorre por meio de qual molécula de superfície?</strong></p>
+            <div class="options">
+                <label><input type="radio" name="p8" value="A"> A) Complexo Principal de Histocompatibilidade (MHC) classe I.</label>
+                <label><input type="radio" name="p8" value="B"> B) Complexo Principal de Histocompatibilidade (MHC) classe II.</label>
+                <label><input type="radio" name="p8" value="C"> C) Molécula coestimuladora CD40.</label>
+                <label><input type="radio" name="p8" value="D"> D) Molécula coestimuladora CD80/86.</label>
+            </div>
+        </div>
+
+        <div class="question-block" id="q9">
+            <p><strong>9. De acordo com o texto sobre plataformas de simulação, qual é uma das vantagens centrais do uso de Inteligência Artificial (IA) na Educação Interprofissional?</strong></p>
+            <div class="options">
+                <label><input type="radio" name="p9" value="A"> A) Substituir completamente o contato presencial e as aulas práticas.</label>
+                <label><input type="radio" name="p9" value="B"> B) Criar pacientes virtuais interativos, cenários repetíveis e fornecer feedback imediato.</label>
+                <label><input type="radio" name="p9" value="C"> C) Eliminar a necessidade de estudar exames laboratoriais na graduação.</label>
+                <label><input type="radio" name="p9" value="D"> D) Diagnosticar e tratar pacientes reais em hospitais escola de forma automatizada.</label>
+            </div>
+        </div>
+
+        <div class="question-block" id="q10">
+            <p><strong>10. Segundo o artigo, a complexidade das imunopatologias exige um manejo multiprofissional. Quais áreas costumam compor e interagir nesse cenário?</strong></p>
+            <div class="options">
+                <label><input type="radio" name="p10" value="A"> A) Apenas medicina e administração hospitalar.</label>
+                <label><input type="radio" name="p10" value="B"> B) Exclusivamente técnicos de radiologia e enfermeiros.</label>
+                <label><input type="radio" name="p10" value="C"> C) Medicina, biomedicina, enfermagem, farmácia, entre outros.</label>
+                <label><input type="radio" name="p10" value="D"> D) Apenas médicos imunologistas de forma isolada.</label>
+            </div>
+        </div>
+
+        <button type="button" onclick="enviarRespostas()">Enviar Respostas</button>
+        <div id="resultado"></div>
+    </form>
+
+    <script>
+        function enviarRespostas() {
+            // 1. Pega o nome do aluno
+            let nome = document.getElementById('studentName').value;
+            if(!nome) {
+                alert("Por favor, preencha o seu nome antes de enviar.");
+                return;
+            }
+
+            let total = 10;
+            // 2. Inicia o texto que vai no corpo do e-mail
+            let corpoEmail = `Respostas da Prova de Pesquisa - Aluno: ${nome}%0D%0A%0D%0A`;
+
+            // 3. Passa por cada uma das 10 questões para ver qual letra foi marcada
+            for(let i = 1; i <= total; i++) {
+                let questaoId = 'p' + i;
+                let opcoes = document.getElementsByName(questaoId);
+                let respostaAluno = 'Não respondeu';
+
+                for(let opt of opcoes) {
+                    if(opt.checked) {
+                        respostaAluno = opt.value;
+                        break; // Se achou a marcada, para de procurar nesta questão
+                    }
+                }
+
+                // 4. Adiciona a resposta da questão ao texto do e-mail
+                corpoEmail += `Questão ${i}: ${respostaAluno}%0D%0A`;
+            }
+
+            // 5. Mostra um aviso na tela para o aluno confirmar o e-mail
+            let notaDiv = document.getElementById('resultado');
+            notaDiv.innerHTML = `Preparando o envio! Por favor, verifique se o seu aplicativo de e-mail abriu e clique em "Enviar" lá.`;
+
+            // 6. Monta o link para o envio de e-mail e redireciona
+            let emailDestino = "niskier.rodrigo@gmail.com";
+            let assunto = `Respostas da Prova de Seleção UNIPE - ${nome}`;
+            let mailtoLink = `mailto:${emailDestino}?subject=${assunto}&body=${corpoEmail}`;
+            
+            // 7. Abre o aplicativo de e-mail do usuário
+            window.location.href = mailtoLink;
+        }
+    </script>
+</body>
+</html>
